@@ -1,0 +1,24 @@
+{
+  "n_transitions": 10000,
+  "seed": 20261230,
+  "profile": "uniform",
+  "event_sampling": "uniform event-class profile, including presentation-only",
+  "event_counts": {
+    "authority_expiry": 1128,
+    "challenge_with_new_evidence": 1055,
+    "content_classification_change": 322,
+    "content_conclusion_change": 292,
+    "content_reason_change": 273,
+    "content_value_change": 244,
+    "contestability_degradation": 1144,
+    "dependency_change": 1132,
+    "legal_or_procedural_change": 1103,
+    "presentation_only_change": 1117,
+    "source_integrity_failure": 1094,
+    "use_escalation": 1096
+  },
+  "selective_review_actions": 17377,
+  "universal_reset_review_actions": 35532,
+  "actions_avoided_vs_universal": 18155,
+  "interpretation": "Rule-coverage scenario; not an estimate of administrative incidence or field effectiveness."
+}

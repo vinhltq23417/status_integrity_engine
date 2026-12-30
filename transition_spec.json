@@ -1,0 +1,76 @@
+{
+  "title": "SIM DG transition rules transcribed for a clean implementation",
+  "dimensions": ["E", "L", "A", "C"],
+  "states": ["U", 0, 1, 2],
+  "event_sampling": {
+    "method": "uniform event-class sampling by default, with optional weighted profiles",
+    "interpretation": "Rule-coverage scenarios only; not a model of real event incidence.",
+    "profiles": {
+      "uniform": {
+        "material_content_change": 1,
+        "use_escalation": 1,
+        "legal_or_procedural_change": 1,
+        "authority_expiry": 1,
+        "contestability_degradation": 1,
+        "dependency_change": 1,
+        "presentation_only_change": 1,
+        "source_integrity_failure": 1,
+        "challenge_with_new_evidence": 1
+      },
+      "legal_heavy": {
+        "material_content_change": 1,
+        "use_escalation": 2,
+        "legal_or_procedural_change": 5,
+        "authority_expiry": 2,
+        "contestability_degradation": 1,
+        "dependency_change": 1,
+        "presentation_only_change": 1,
+        "source_integrity_failure": 1,
+        "challenge_with_new_evidence": 1
+      },
+      "material_heavy": {
+        "material_content_change": 5,
+        "use_escalation": 1,
+        "legal_or_procedural_change": 1,
+        "authority_expiry": 1,
+        "contestability_degradation": 1,
+        "dependency_change": 3,
+        "presentation_only_change": 1,
+        "source_integrity_failure": 2,
+        "challenge_with_new_evidence": 2
+      }
+    }
+  },
+  "events": {
+    "material_content_change": {"subtypes": ["content_value_change", "content_classification_change", "content_reason_change", "content_conclusion_change"], "impact": ["E", "A"], "additional_impact": {"content_reason_change": ["C"]}},
+    "use_escalation": {"fixed_impact": ["A"], "conditional_dimensions": ["E", "L", "C"], "rule": "Reset a conditional dimension iff support compatibility is false or cannot be established (missing/unknown)."},
+    "legal_or_procedural_change": {"impact": ["L", "A", "C"]},
+    "authority_expiry": {"impact": ["A"]},
+    "contestability_degradation": {"impact": ["C"]},
+    "dependency_change": {"impact": ["E", "A"]},
+    "presentation_only_change": {"impact": []},
+    "source_integrity_failure": {"impact": ["E", "A"]},
+    "challenge_with_new_evidence": {"impact": ["E", "A"]}
+  },
+  "state_updates": {
+    "material_content_change": {"E": "U", "A": "U", "conditional": {"content_reason_change": {"C": "U"}}},
+    "use_escalation": {"A": 0, "conditional": {"E": "U", "L": "U", "C": "U"}},
+    "legal_or_procedural_change": {"L": "U", "A": 0, "C": "U"},
+    "authority_expiry": {"A": 0},
+    "contestability_degradation": {"C": 0},
+    "dependency_change": {"E": "U", "A": "U"},
+    "presentation_only_change": {},
+    "source_integrity_failure": {"E": 0, "A": "U"},
+    "challenge_with_new_evidence": {"E": "U", "A": "U"}
+  },
+  "use_thresholds": {
+    "P1": {"E": 1, "L": 1, "A": 1, "C": 0},
+    "P2": {"E": 1, "L": 2, "A": 2, "C": 1},
+    "P3": {"E": 2, "L": 2, "A": 2, "C": 2},
+    "P4": {"E": 2, "L": 2, "A": 2, "C": 2}
+  },
+  "policies": {
+    "selective_rule_policy": "Review the dimensions specified by the selected event rule.",
+    "universal_reset": "Review all four dimensions after every material event; presentation-only changes are nonmaterial."
+  }
+}

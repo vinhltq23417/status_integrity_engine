@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-30T11:03:20.804578+00:00",
+  "script": "run_scenario.py",
+  "specification": "transition_spec.json",
+  "n": 10000,
+  "seed": 20261230,
+  "profile": "uniform",
+  "outputs": [
+    "transitions.csv",
+    "manual_audit_sample.csv",
+    "summary.json"
+  ]
+}

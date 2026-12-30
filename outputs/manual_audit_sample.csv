@@ -1,0 +1,41 @@
+﻿event,event_subtype,support_compatibility,state_before,state_after,rule_impact_dimensions,selective_policy_review,universal_reset_review,selective_review_actions,universal_review_actions,transition_id
+use_escalation,,"{""C"": true, ""E"": false, ""L"": true}","{""A"":2,""C"":1,""E"":1,""L"":1}","{""A"":0,""C"":1,""E"":""U"",""L"":1}",E;A,E;A,E;L;A;C,2,4,148
+contestability_degradation,,{},"{""A"":1,""C"":1,""E"":2,""L"":0}","{""A"":1,""C"":0,""E"":2,""L"":0}",C,C,E;L;A;C,1,4,472
+challenge_with_new_evidence,,{},"{""A"":2,""C"":1,""E"":""U"",""L"":""U""}","{""A"":""U"",""C"":1,""E"":""U"",""L"":""U""}",E;A,E;A,E;L;A;C,2,4,513
+use_escalation,,"{""C"": false, ""E"": true, ""L"": true}","{""A"":1,""C"":1,""E"":2,""L"":""U""}","{""A"":0,""C"":""U"",""E"":2,""L"":""U""}",A;C,A;C,E;L;A;C,2,4,539
+challenge_with_new_evidence,,{},"{""A"":""U"",""C"":""U"",""E"":2,""L"":0}","{""A"":""U"",""C"":""U"",""E"":""U"",""L"":0}",E;A,E;A,E;L;A;C,2,4,645
+source_integrity_failure,,{},"{""A"":2,""C"":1,""E"":1,""L"":""U""}","{""A"":""U"",""C"":1,""E"":0,""L"":""U""}",E;A,E;A,E;L;A;C,2,4,1018
+source_integrity_failure,,{},"{""A"":2,""C"":2,""E"":1,""L"":1}","{""A"":""U"",""C"":2,""E"":0,""L"":1}",E;A,E;A,E;L;A;C,2,4,1500
+use_escalation,,"{""C"": true, ""E"": false, ""L"": false}","{""A"":0,""C"":""U"",""E"":0,""L"":2}","{""A"":0,""C"":""U"",""E"":""U"",""L"":""U""}",E;L;A,E;L;A,E;L;A;C,3,4,1829
+authority_expiry,,{},"{""A"":1,""C"":1,""E"":1,""L"":""U""}","{""A"":0,""C"":1,""E"":1,""L"":""U""}",A,A,E;L;A;C,1,4,1875
+dependency_change,,{},"{""A"":0,""C"":0,""E"":0,""L"":0}","{""A"":""U"",""C"":0,""E"":""U"",""L"":0}",E;A,E;A,E;L;A;C,2,4,2056
+authority_expiry,,{},"{""A"":1,""C"":2,""E"":0,""L"":2}","{""A"":0,""C"":2,""E"":0,""L"":2}",A,A,E;L;A;C,1,4,2076
+legal_or_procedural_change,,{},"{""A"":1,""C"":0,""E"":2,""L"":2}","{""A"":0,""C"":""U"",""E"":2,""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,2140
+use_escalation,,"{""C"": false, ""E"": true, ""L"": false}","{""A"":2,""C"":0,""E"":0,""L"":2}","{""A"":0,""C"":""U"",""E"":0,""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,2760
+contestability_degradation,,{},"{""A"":2,""C"":0,""E"":""U"",""L"":""U""}","{""A"":2,""C"":0,""E"":""U"",""L"":""U""}",C,C,E;L;A;C,1,4,2998
+authority_expiry,,{},"{""A"":2,""C"":1,""E"":1,""L"":2}","{""A"":0,""C"":1,""E"":1,""L"":2}",A,A,E;L;A;C,1,4,3261
+source_integrity_failure,,{},"{""A"":2,""C"":1,""E"":""U"",""L"":0}","{""A"":""U"",""C"":1,""E"":0,""L"":0}",E;A,E;A,E;L;A;C,2,4,3427
+use_escalation,,"{""C"": false, ""E"": false, ""L"": true}","{""A"":0,""C"":0,""E"":2,""L"":""U""}","{""A"":0,""C"":""U"",""E"":""U"",""L"":""U""}",E;A;C,E;A;C,E;L;A;C,3,4,3622
+dependency_change,,{},"{""A"":2,""C"":0,""E"":1,""L"":""U""}","{""A"":""U"",""C"":0,""E"":""U"",""L"":""U""}",E;A,E;A,E;L;A;C,2,4,3682
+legal_or_procedural_change,,{},"{""A"":1,""C"":""U"",""E"":1,""L"":2}","{""A"":0,""C"":""U"",""E"":1,""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,4262
+legal_or_procedural_change,,{},"{""A"":0,""C"":2,""E"":1,""L"":""U""}","{""A"":0,""C"":""U"",""E"":1,""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,4758
+source_integrity_failure,,{},"{""A"":1,""C"":2,""E"":0,""L"":0}","{""A"":""U"",""C"":2,""E"":0,""L"":0}",E;A,E;A,E;L;A;C,2,4,4771
+source_integrity_failure,,{},"{""A"":""U"",""C"":2,""E"":2,""L"":0}","{""A"":""U"",""C"":2,""E"":0,""L"":0}",E;A,E;A,E;L;A;C,2,4,4811
+contestability_degradation,,{},"{""A"":2,""C"":0,""E"":1,""L"":""U""}","{""A"":2,""C"":0,""E"":1,""L"":""U""}",C,C,E;L;A;C,1,4,5129
+presentation_only_change,,{},"{""A"":2,""C"":2,""E"":""U"",""L"":""U""}","{""A"":2,""C"":2,""E"":""U"",""L"":""U""}",,,,0,0,5158
+authority_expiry,,{},"{""A"":""U"",""C"":""U"",""E"":1,""L"":0}","{""A"":0,""C"":""U"",""E"":1,""L"":0}",A,A,E;L;A;C,1,4,5240
+legal_or_procedural_change,,{},"{""A"":2,""C"":""U"",""E"":""U"",""L"":""U""}","{""A"":0,""C"":""U"",""E"":""U"",""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,5820
+content_value_change,content_value_change,{},"{""A"":""U"",""C"":""U"",""E"":""U"",""L"":0}","{""A"":""U"",""C"":""U"",""E"":""U"",""L"":0}",E;A,E;A,E;L;A;C,2,4,5907
+content_classification_change,content_classification_change,{},"{""A"":2,""C"":2,""E"":0,""L"":""U""}","{""A"":""U"",""C"":2,""E"":""U"",""L"":""U""}",E;A,E;A,E;L;A;C,2,4,6013
+use_escalation,,"{""C"": true, ""E"": true, ""L"": true}","{""A"":1,""C"":""U"",""E"":0,""L"":1}","{""A"":0,""C"":""U"",""E"":0,""L"":1}",A,A,E;L;A;C,1,4,6149
+dependency_change,,{},"{""A"":2,""C"":""U"",""E"":1,""L"":0}","{""A"":""U"",""C"":""U"",""E"":""U"",""L"":0}",E;A,E;A,E;L;A;C,2,4,6379
+dependency_change,,{},"{""A"":1,""C"":""U"",""E"":0,""L"":""U""}","{""A"":""U"",""C"":""U"",""E"":""U"",""L"":""U""}",E;A,E;A,E;L;A;C,2,4,7091
+legal_or_procedural_change,,{},"{""A"":2,""C"":1,""E"":""U"",""L"":1}","{""A"":0,""C"":""U"",""E"":""U"",""L"":""U""}",L;A;C,L;A;C,E;L;A;C,3,4,7585
+challenge_with_new_evidence,,{},"{""A"":""U"",""C"":0,""E"":2,""L"":2}","{""A"":""U"",""C"":0,""E"":""U"",""L"":2}",E;A,E;A,E;L;A;C,2,4,7740
+presentation_only_change,,{},"{""A"":1,""C"":1,""E"":""U"",""L"":2}","{""A"":1,""C"":1,""E"":""U"",""L"":2}",,,,0,0,7791
+presentation_only_change,,{},"{""A"":2,""C"":""U"",""E"":0,""L"":1}","{""A"":2,""C"":""U"",""E"":0,""L"":1}",,,,0,0,8135
+use_escalation,,"{""C"": false, ""E"": true, ""L"": true}","{""A"":0,""C"":2,""E"":""U"",""L"":2}","{""A"":0,""C"":""U"",""E"":""U"",""L"":2}",A;C,A;C,E;L;A;C,2,4,8475
+content_value_change,content_value_change,{},"{""A"":2,""C"":0,""E"":""U"",""L"":2}","{""A"":""U"",""C"":0,""E"":""U"",""L"":2}",E;A,E;A,E;L;A;C,2,4,8818
+authority_expiry,,{},"{""A"":""U"",""C"":0,""E"":2,""L"":""U""}","{""A"":0,""C"":0,""E"":2,""L"":""U""}",A,A,E;L;A;C,1,4,8826
+authority_expiry,,{},"{""A"":1,""C"":""U"",""E"":0,""L"":2}","{""A"":0,""C"":""U"",""E"":0,""L"":2}",A,A,E;L;A;C,1,4,9793
+content_classification_change,content_classification_change,{},"{""A"":0,""C"":""U"",""E"":""U"",""L"":1}","{""A"":""U"",""C"":""U"",""E"":""U"",""L"":1}",E;A,E;A,E;L;A;C,2,4,9803

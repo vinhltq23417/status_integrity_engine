@@ -1,0 +1,24 @@
+{
+  "transitions_per_run": 10000,
+  "seed_start": 1,
+  "seed_end": 30,
+  "runs_per_profile": 30,
+  "reduction_metric": "(universal_actions - selective_actions) / universal_actions",
+  "profiles": {
+    "uniform": {
+      "mean_reduction_vs_universal": 0.5076054052742562,
+      "min_reduction_vs_universal": 0.5044380370872908,
+      "max_reduction_vs_universal": 0.5120876638047899
+    },
+    "legal_heavy": {
+      "mean_reduction_vs_universal": 0.44250808089018084,
+      "min_reduction_vs_universal": 0.43821608309240817,
+      "max_reduction_vs_universal": 0.44603064066852366
+    },
+    "material_heavy": {
+      "mean_reduction_vs_universal": 0.4881090286077077,
+      "min_reduction_vs_universal": 0.486212942301562,
+      "max_reduction_vs_universal": 0.4900711479239673
+    }
+  }
+}

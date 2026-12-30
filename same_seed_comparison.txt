@@ -1,0 +1,8 @@
+Same-seed default comparison after shared-sampler refactor
+Seed: 20261230
+Profile: uniform
+transitions.csv: byte-identical
+manual_audit_sample.csv: byte-identical
+summary.json: byte-identical
+
+Profile was already present in the pre-refactor summary and manifest; the refactor preserved the full default output.
